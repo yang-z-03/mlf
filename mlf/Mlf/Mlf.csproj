@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="11.3.6"/>
+        <PackageReference Include="Avalonia.Desktop" Version="11.3.6"/>
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.6"/>
+        <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.6"/>
+        <!--Condition below is needed to remove Avalonia.Diagnostics package from build output in Release configuration.-->
+        <PackageReference Include="Avalonia.Diagnostics" Version="11.3.6">
+            <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+            <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Remove="Resources\gonville-13.otf" />
+      <AvaloniaResource Include="Resources\gonville-13.otf" />
+      <None Remove="Resources\plex-sans.ttf" />
+      <AvaloniaResource Include="Resources\plex-sans.ttf" />
+      <None Remove="Resources\plex-sans-light.ttf" />
+      <AvaloniaResource Include="Resources\plex-sans-light.ttf" />
+      <None Remove="Resources\leipzig.ttf" />
+      <AvaloniaResource Include="Resources\leipzig.ttf" />
+      <None Remove="Resources\edwin.otf" />
+      <AvaloniaResource Include="Resources\edwin.otf" />
+      <None Remove="Resources\edwin-b.otf" />
+      <AvaloniaResource Include="Resources\edwin-b.otf" />
+      <None Remove="Resources\edwin-bi.otf" />
+      <AvaloniaResource Include="Resources\edwin-bi.otf" />
+      <None Remove="Resources\edwin-i.otf" />
+      <AvaloniaResource Include="Resources\edwin-i.otf" />
+    </ItemGroup>
+</Project>

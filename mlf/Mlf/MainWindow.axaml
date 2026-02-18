@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Width="850" Height="650" WindowStartupLocation="CenterScreen"
+        x:Class="Mlf.MainWindow"
+        Title="Multiline Lyrics Format (Mlf)">
+    <DockPanel>
+        <Label FontFamily="Arial, Helvetica" FontSize="40" FontWeight="Normal"
+               HorizontalAlignment="Center" x:Name="Heading"
+               Padding="20 40 20 10"
+               DockPanel.Dock="Top">
+            Title
+        </Label>
+        <Label FontFamily="Arial, Helvetica" FontSize="20" FontWeight="Bold"
+               HorizontalAlignment="Center" x:Name="SubHeading"
+               Padding="20 0 20 40"
+               DockPanel.Dock="Top">
+            Composer
+        </Label>
+        <ScrollViewer HorizontalScrollBarVisibility="Auto" 
+                      HorizontalSnapPointsAlignment="Near"
+                      VerticalScrollBarVisibility="Disabled"
+                      Padding="0 0">
+            <Border BorderThickness="30 0 100 0" BorderBrush="Transparent">
+            <Grid HorizontalAlignment="Center" VerticalAlignment="Center"
+                  x:Name="Displayer" Background="White"/>
+            </Border>
+    </ScrollViewer>
+    </DockPanel>
+</Window>

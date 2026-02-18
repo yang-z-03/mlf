@@ -1,0 +1,81 @@
+
+# preliminaries
+
+title       : Requiem in D Minor, K. V. 626
+composer    : W. A. Mozart
+duration    : 2:0.0
+
+//
+
+[Soprano] ||| <I. Introitum:b!> <Requiem aeternam!>  {7} |                                          | . . .            <tutti>  Re-    | -. qui-. em. ae-. ter- - | nam do-. na. e- is, | Do-. mi-.. ne,.. re- -. qui-. em. ae-.       |
+[Alto]    |||                                        {7} |                                          | . <tutti> Re- -. qui-. em. ae-.  | ter- nam do- na          | e- is, Do- -        | -. mi-.. ne,.. do-. na. e- -                 |
+[Tenore]  |||                                        {7} |                  . . .      <tutti> Re-  | -. qui-. em. ae-. ter- -         | - nam    do- na          | e- is, Do- -. mi-.. ne,.. | re-. -.. qui-.. em. ae-. ter- nam      | 
+[Basso]   |||                                        {7} | <Adagio> . <tutti> Re- -. qui-. em. ae-. | ter- - nam, ae-          | ter- nam do- na          | e- is, do- na       | do-. na. e-. is. Do-. mi-.. ne,.. re-. qui-.         |
+
+//
+
+[Soprano]   | -. qui-. em. ae-. ter- - | nam do-. na. e- is | Do-. mi-.. ne,.. re- -. qui-. em. ae-.   | ter- - nam do-. na. | e-. is,. Do-. -.. mi-.. ne! .                  | -. et. lux. per-. pe-. -.. tu-.. a, |
+[Alto]      | ter- nam do- na          | e- is, Do- -       | -. mi-.. ne,.. do-. na. e- -             | - -. is,. Do-. mi-.. ne,.. do-. na.  | e-. is,. Do-. -.. mi-.. ne! . | -. et. lux. per-. pe-. -.. tu-.. a, |
+[Tenore]    | - -nam do- na            | e- is, Do- -. mi-.. ne,.. | re-. -.. qui-.. em. ae-. ter- nam | do- -. na. e-. is,. Do-. mi-.. ne,.. | e-. is,. Do-. -.. mi-.. ne! . | -. et. lux. per-. pe-. -.. tu-.. a, |
+[Basso]     | ter- nam do- na          | e- is, do- na | do-. na. e-. is,. Do-. mi-.. ne,.. re-. qui-. | em ae- ter-. nam. do-. na.           | e-. is,. Do-. -.. mi-.. ne! . | -. et. lux. per-. pe-. -.. tu-.. a, |
+
+//
+
+[Soprano]   | -. et. lux. per-. pe-. -.. tu-.. a, | lu-. -.. ce-.. at, . . | lu- ce-. at. e- - | is! . . . |     |  <solo> Te de- -. cet. hym- | -. nus,. De- us. in. Si- | on; . . . | et ti- bi. red-. de-. -.. tur.. | vo-. tum. in. Je-. ru- -. -.. sa-.. | 
+[Basso]     | -. et. lux. per-. pe-. -.. tu-.. a, | lu-. -.. ce-.. at, . . | lu- ce-. at. e- - | is! . . . | {6}                                                                                                                                              |
+
+//
+
+[Soprano]   |        lem . .     .               | Ex- au- - di-                             | -. o-. ra-. ti-. o-. nem. me-         | am; . . . | ad te o- -. mnis.             | ca- ro ve- -. -.. ni-..          |
+[Alto]      | {10} | . . .. Ex-. au-. di.        | .. ex-. au-. di,. .. ex-. au-. di-.. o-.. | ra- -. ti-. o-. nem. me-              | am; . .. ad. te, | .. ad. te -. o- mnis,. | o- mnis ca-. ro. ve-. -.. ni-..  | 
+[Tenore]    | {10} | . .. Ex-. au-. di,. .. ex-. | au-. di,. .. ex-. au- di. o-.             | ra-. ti-. o-. nem.   me- -            | am; .. ad. te, .. ad. | te o- - mnis, | o-. mnis. ca-. ro. ve- -. ni-.       |
+[Basso]     |        . .. Ex-. au-. di,. .. ex-. | au-. di,. .. ex-. au- di,. ex-.           | au-. di.. o-.. ra-. ti-. o-. nem. me- | am; .. ad. te, .. ad. | te ad. te. o-. mnis,. o-. mnis. | ca- ro ve- -. ni-. |
+
+//
+
+[Soprano]   | et . . . | {1} |                                     |                   | .. <f> Do- na,. do- na         | e- - - -. is,.          | Do-. -.. mi-.. ne! Do- -. na,. | do- -. na. e-. is. re- | -. qui-. em. ae-. ter- -      |
+[Alto]      | et . . . | {1} | . . ..                   <f> Do- na | do- na e- -. is,. | Do-. -.. mi-.. ne! do- na,     | do-. na. e- -. is. re-  | -. qui-. em. ae-. ter- - | - -. nam,. do-. na. e-. is,. | Do-. -.. mi-.. ne! .. do- na. |
+[Tenore]    | et . . . | {1} |                                     | . . . <f> Re-     | -. qui-. em. ae-. ter- -       | nam      .  .      .    | .. do na,. do- na        | e- -. is,. do- -. na.        | e-. is,. . do- -              |
+[Basso]     | et . . . | {1} | . <f> <tutti> Re- -. qui-. em. ae-. | ter- - -  -       | nam  . . .                     | .. do- na,.  do- -. na. | e-. is,. . .. e- is,.    | Do-. -.. mi-.. ne! . .       | .. do- na,. do- na            |
+
+//
+
+[Soprano]   | - nam,. ae-. ter- - | - nam,. ae. ter- - | nam,. et. lux. per-. pe-. -.. tu-.. a, | .. et. lux. per-. pe-. -.. tu-.. a | .              lu- - ce-. at. | e-. is,. .. <p> et. lux. per-. | pe-. -.. tu-.. a lu- ce-. at. | e- - is!- - ||
+[Alto]      | e- is, .. do- na.   | e- is, .. do- -.   | na, . .. et. lux. per-.                | pe-. -.. tu-.. a .. et. lux. per-. | pe-. -.. tu-.. a lu- ce-. at. | e-. is,. .. <p> et. lux. per-. | pe-. -.. tu-.. a lu- ce-. at. | e- - is!- - ||
+[Tenore]    | na, . do- -         | na, . do- -        | na, . .. et. lux. per-.                | pe-. -.. tu-.. a .. et. lux. per-. | pe-. -.. tu-.. a lu- ce-. at. | e-. is,. .. <p> et. lux. per-. | pe-. -.. tu-.. a lu- ce-. at. | e- - is!- - ||
+[Basso]     | e- -. is,. do- na   | e- -. is,. do- -   | na, . . .                              |                                    | {4}                                                                                                          ||
+
+//
+
+[Soprano]   | <II. Kyrie:b!> <Allegro>        |                               | | . . <f> Ky- -.  ri-. | e e- lei- -. i-. | son, .. e-. lei- - | - - - -               | - i- son, .. e-. | le- -. i-. son,. e-. le- | - i- son,. e-. le- | - i- son! .      |
+[Alto]      |                                 | .. <f> Chri-. ste. e-. lei- - | - - - - | - - - -. i-. | son! . . .       | {2}                                        | Ky- -. ri-. e e- | le- -. i-. son, .    e-. | le- - - - | - - -. -.. i-.. son,. e-. |
+[Tenore]    |                                 |                               | {2}                    | . . .. <f> Chri-. ste. e-. | le- - - - | - - - -              | - i- son,. e-. le- | - i- son! . |                      | . . Ky- -. ri-.           |
+[Basso]     | <f> Ky- -. ri-.            e e- | le- -. i-. son,    .. e-.     | le- - - - | - - -  i-  | son. e-. lei-. i-. son! - | - Ky- - -. ri-. | e e- le- -. i-. | son,. e-. le-. i-. son! . | .. Chri-. ste. e-. le- - | - - - - | - - - -            |
+
+//
+
+[Soprano]   | . . .. Chri-. ste. e-. | le- - - -     | - - - -                | - - -   -. i-.         | son, . Ky- -. ri-. | e e- le- -. i-. | son, .. e-. le- -                    | - - - - | - -. i-. son! .      | .. Chri-. ste. e-. le- - |
+[Alto]      | le-. - -. son, . | .. e-. le- - -. i-. | son, . .. e-. le-. i-. | son . .. e-. -         | le- - - -. i-. | son! . .. Ky- ri-. | e. e-. lei-. son,. .. e-. lei-. son,. | .. e-. le- - | - -. i-. son! . | .. Chri-. ste. e-. le- - |
+[Tenore]    | e e- le- -. i-. | son, .. e-. le- -    | - - - -                | - - -   -              | - - - - | - -. i-. son,. e-. le-    | - - -. i-. son!                       |         | Ky- -. ri-. e e-     | le- -. i-. son, .. e-.   |
+[Basso]     | - i- son, .. e-. | le- - - i- | son,. e-. le-. -.. i-.. son, .  | .. e-. le-. i-. son, . | .. e-. le- - -. i-. | son! . .. Chri-. ste. e-. | le- - - -                 | - - - - | - - - -              | - -. i-. son! .          |
+
+//
+
+[Soprano]   | - - - - | - - - -         | i-. son!. . . .        | {2}                      | . . Ky- -. ri-. | e e- le- -. i-. | son, .. e-. le- -             | - - - i-             | son,. e-. le- - i- | son,. e-. le- - i- | son, . . . | .. e-. le- - i-       |
+[Alto]      | - - - - | - - -. i-. son! | . . .. Chri-. ste. e-. | le- - - - | - - - - | - - - -. i-.         | son,. e-. le-. -.. i-.. son,. e-. le- | - - - - | - -. i-. son! .      | | . . Ky- -. ri-.                       | e e- le- -. i-. | son! . . .       |
+[Tenore]    | le- - - - | - - - -       | - - - -. i-.           | son,. e-. le- - - | - - - - | - - - -. i-. | son! . .. Chri-. ste. e-. | le- - - -. i-. | son! . .. Chri-. ste. e-. | le- - - - | - - - i- | son,. e-. le-. i-. son! . | . . .. Chri-. ste. e-.    |
+[Basso]     |         | . . Ky- -. ri-. | e e- le- -. i-.        | son, .. e-. le- - | - - - - | - - - -      | - -. i-. son! . | . . Ky- -. ri-.               | e e- le- -. i-.      | son, .. e-. le- - | - - -. i-. son! | . . . Chri-. ste. e-. | le- - - -. i-. |
+
+//
+
+[Soprano]   | son! . . . | . . .. Chri-. ste. e-. | le- - - -. i-.         | son,. e-. le- - i-              | son! . . .          | .. Chri-. ste. e-. le- - | - - - - | - - -. i-. son,. e-.                | le- -. i-. son,. e-. le-. i-.   |       son! . . .  |
+[Alto]      | . . .. Chri-. ste. e-. | le- - -. i-. | son,. e-. le- - i-   | son! Ky-. -.. ri-.. e. e-. lei- | son,. e-. - le- -   | - -. i-. son,. e-. le-   | i- son! . .                   | . Ky- -. ri-. e. e-. | le- i- son,. Ky- ri-.    |   e e- le- -. i-. |
+[Tenore]    | le- - - -. i-. | son,. e-. le- - i- | son, . .. e-. le-. i-. | son! Ky-. -.. ri-.. e, Ky-. -.. ri-.. | e. e-. - le- -. i-. | son, Ky- -. ri-. e | -. e-. le-. i-. son,. e-. le- | - - i- son,. e-. | le- -. i-. son,. e-. le-. i-.| son,. e-. le- - - |
+[Basso]     | son,. e-. le- - i- | son! . . .     | . . .. Chri-. ste. e-. | le- - - -. i-.                  | son!. Ky- ri-. e e- |   le- -. i-. son, .. e-. | le- - - - | - - i- son,. e-.  | le- -. i-. son! .                         | . . .. Chri-. ste. e-.  |
+
+//
+
+[Soprano]   | . . .. Chri-. ste. e-. | le- - - -. i-.         | son! . .. Chri-. ste. e-. | le- - - - | -. i-. son,. e-. le- i-                     | son! <fer> - . <Adagio> Ky-. -.. ri-.. | e e- le- i- | <fer> son! - - - |||
+[Alto]      | son, .. e-. le- -. i-. | son . .. Chri-. ste. e-.         | le- - - -.  i-. | son! Ky-. -.. ri-.. e, Ky-. -.. ri-.. | e e- le- -. i-. | son! <fer> - .          Ky-. -.. ri-.. | e e- le- i- | <fer> son! - - - |||
+[Tenore]    | - - -. i-. son,.   e-. | le- i- son, . | .. e-. le-. i-. son,. e-. le-. i-. | son! Ky-. -.. ri-.. e, Ky-. -.. ri-.. | e e- le- -. i-. | son! <fer> - .          Ky-. -.. ri-.. | e e- le- i- | <fer> son! - - - |||
+[Basso]     | le- - - -. i-. | son,. e-. le-. i-. son,. e-. le-. i-.    | son, . . .. e-. | le- -. i-. son,. e-. le- | -. i-. son,.  e-. le- -. i-. | son! <fer> - .          Ky-. -.. ri-.. | e e- le- i- | <fer> son! - - - |||
