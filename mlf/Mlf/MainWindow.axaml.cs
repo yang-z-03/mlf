@@ -568,7 +568,7 @@ namespace Mlf
             blk.FontSize = 11;
             blk.Text = text;
             blk.Foreground =  new SolidColorBrush(Colors.Red);
-            blk.Padding = new Thickness(0, 5, 0, 0);
+            blk.Padding = new Thickness(2, 5, 2, 0);
             Grid.SetColumn(blk, column);
             Grid.SetRow(blk, row);
             parent.Children.Add(blk);

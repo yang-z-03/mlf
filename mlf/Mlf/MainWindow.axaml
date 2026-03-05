@@ -24,7 +24,7 @@
                       Padding="0 0">
             <Border BorderThickness="30 0 100 0" BorderBrush="Transparent">
             <Grid HorizontalAlignment="Center" VerticalAlignment="Center"
-                  x:Name="Displayer" Background="White"/>
+                  x:Name="Displayer"/>
             </Border>
     </ScrollViewer>
     </DockPanel>
